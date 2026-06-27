@@ -2,6 +2,13 @@
 title: "Analyzing US Births and Basketball Recruits"
 author: Michelle Liu
 format: html
+execute:
+  echo: false
 ---
 
-5 + 5
+
+```{r}
+#| message:false
+library(tidyverse)
+library(readxl)
+```
